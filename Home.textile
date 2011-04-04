@@ -1,1 +1,1 @@
-Welcome to the devise_invitable wiki!
+"Custom Content in Invite Email":Custom-Content-in-Invite-Email
