@@ -1,1 +1,1 @@
-"Custom Content in Invite Email":Custom-Content-in-Invite-Email
+"Custom Content in Invite Email":wiki/Custom-Content-in-Invite-Email
