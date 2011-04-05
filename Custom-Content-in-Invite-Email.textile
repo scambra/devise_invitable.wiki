@@ -1,3 +1,0 @@
-Anyone have good advice on extending Devise Invitable so the invite method can be passed a variale with text to be included in the invite email as custom content?
-
-Please put it here if you do.
