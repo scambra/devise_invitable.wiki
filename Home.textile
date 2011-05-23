@@ -1,2 +1,2 @@
 "Custom Content in Invite Email":wiki/Custom-Content-in-Invite-Email
-"Seeding invitable model without sending invitation emails":wiki/Seeding-Users-without-sending-invitation-emails
+"Seeding invitable model without sending invitation emails":wiki/Seeding-invitable-model-without-sending-invitation-emails
