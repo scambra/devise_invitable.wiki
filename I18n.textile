@@ -2,3 +2,9 @@ Translations for DeviseInvitable
 
 Danish (devise_invitable.da.yml)
 "https://gist.github.com/1065742":https://gist.github.com/1065742 by "@cabgfx":http://github.com/cabgfx
+
+German (devise_invitable.de.yml)
+"https://gist.github.com/1311857":https://gist.github.com/1311857 by "@preek":http://github.com/preek
+
+Dutch (devise_invitable.nl.yml)
+"https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
