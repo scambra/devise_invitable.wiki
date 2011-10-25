@@ -1,2 +1,3 @@
 "Custom invite emails for different use cases":wiki/Customizing-for-different-Invite-use-cases-(emails-etc.)
 "Seeding invitable model without sending invitation emails":wiki/Seeding-invitable-model-without-sending-invitation-emails
+"I18n":wiki/I18n
