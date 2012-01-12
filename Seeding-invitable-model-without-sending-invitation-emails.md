@@ -2,7 +2,7 @@ Some might consider it useless noise to fire off invitation emails when seeding 
 
 Here's how to prevent that:
 
-
+```ruby
     # put this in db/seeds.rb or equivalent
     def adduser(email, password)
       @user = User.invite!(:email => email) do |u|
@@ -18,3 +18,4 @@ Here's how to prevent that:
     adduser("user3@example.com", "123456")
 
     # hmmm... same passwords? Naughty seeds! ;)
+```
