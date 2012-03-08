@@ -51,3 +51,5 @@ config.mailer = "InviteMailer"
 to make invite mailer your default class to send emails (wont override your other emails, which will still be sent by devise mailer)
 
 Lastly, create your views in views/invite_mailer/guest_invitation_instructions and you should be all set!
+
+**NOTE:** When you create custom mailer (for example "InviteMailer") old devise mailer views should be moved to new mailer directory (just copy files from /app/views/devise/mailer/ to /app/views/invite_mailer/).
