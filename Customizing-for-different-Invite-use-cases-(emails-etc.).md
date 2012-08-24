@@ -53,3 +53,24 @@ to make invite mailer your default class to send emails (wont override your othe
 Lastly, create your views in views/invite_mailer/guest_invitation_instructions and you should be all set!
 
 **NOTE:** When you create custom mailer (for example "InviteMailer") old devise mailer views should be moved to new mailer directory (just copy files from /app/views/devise/mailer/ to /app/views/invite_mailer/).
+
+## Customizing email headers
+
+Sometimes you might want to add a dynamic email header instead of pulling something statically from in `config/locals`. For example, a custom subject header. Here's an easy way to achieve just that.
+
+Inside your "resource" (usually User) model:
+
+```ruby
+class User < ActiveRecord::Base
+  #... regular implementation ...
+  
+  # This method is called interally during the Devise invitation process. We are
+  # using it to allow for a custom email subject. These options get merged into the
+  # internal devise_invitable options. Tread Carefully.
+  #
+  def headers_for
+    msg = "#{invited_by.full_name} has invited you to [Awesome Site]."
+    action == :invitation_instructions ? { :subject => msg } : {}
+  end
+end
+```
