@@ -56,9 +56,7 @@ Lastly, create your views in views/invite_mailer/guest_invitation_instructions a
 
 ## Customizing email headers
 
-Sometimes you might want to add a dynamic email header instead of pulling something statically from in `config/locals`. For example, a custom subject header. Here's an easy way to achieve just that.
-
-Inside your "resource" (usually User) model:
+Sometimes you might want to add a dynamic email header instead of pulling something statically from `config/locals`. For example, a personalized custom subject header. Here's an easy way to achieve this:
 
 ```ruby
 class User < ActiveRecord::Base
