@@ -66,9 +66,9 @@ class User < ActiveRecord::Base
   # using it to allow for a custom email subject. These options get merged into the
   # internal devise_invitable options. Tread Carefully.
   #
-  def headers_for
-    msg = "#{invited_by.full_name} has invited you to [Awesome Site]."
-    action == :invitation_instructions ? { :subject => msg } : {}
+ def headers_for(action)
+    return {} unless invited_by && action == :invitation_instructions
+    { subject: "#{invited_by.full_name} has given you access to their Lot Six account" }
   end
 end
 ```
