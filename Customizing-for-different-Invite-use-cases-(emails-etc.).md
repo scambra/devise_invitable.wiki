@@ -68,7 +68,7 @@ class User < ActiveRecord::Base
   #
  def headers_for(action)
     return {} unless invited_by && action == :invitation_instructions
-    { subject: "#{invited_by.full_name} has given you access to their Lot Six account" }
+    { subject: "#{invited_by.full_name} has given you access to their account" }
   end
 end
 ```
