@@ -24,7 +24,7 @@ def self.invite_friend!(attributes={}, invited_by=nil)
  end
 end
 ```
-From here if you run User.invite_guest!(:email => 'email@domain.com') you should get an error that says that Devise::Mailer has no method such as guest_invitation_instructions. 
+From here if you run ```User.invite_guest!(:email => 'email@domain.com')``` you should get an error that says that Devise::Mailer has no method such as guest_invitation_instructions. 
 
 The way to fix this is to create your own mailer class that inherits from Devise::Mailer, and create those methods yourself. EG.
 
