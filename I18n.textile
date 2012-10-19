@@ -8,3 +8,6 @@ German (devise_invitable.de.yml)
 
 Dutch (devise_invitable.nl.yml)
 "https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
+
+Spanish (devise_invitable.es.yml)
+"https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
