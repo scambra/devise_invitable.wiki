@@ -11,3 +11,6 @@ Dutch (devise_invitable.nl.yml)
 
 Spanish (devise_invitable.es.yml)
 "https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
+
+Russian (devise_invitable.ru.yml)
+"https://gist.github.com/4001382":https://gist.github.com/4001382 by "@NILID":https://github.com/NILID
