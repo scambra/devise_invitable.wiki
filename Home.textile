@@ -2,3 +2,4 @@
 "Seeding invitable model without sending invitation emails":wiki/Seeding-invitable-model-without-sending-invitation-emails
 "Disable devise recoverable if invitation was not accepted":wiki/Disabling-devise-recoverable,-if-invitation-was-not-accepted
 "I18n":wiki/I18n
+"Working with strong parameters gem":wiki/Devise-Invitable-with-Strong-Parameters
