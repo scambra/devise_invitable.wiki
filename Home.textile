@@ -3,4 +3,4 @@
 "Disable devise recoverable if invitation was not accepted":wiki/Disabling-devise-recoverable,-if-invitation-was-not-accepted
 "I18n":wiki/I18n
 "Working with strong parameters gem":wiki/Devise-Invitable-with-Strong-Parameters
-"Integration with ActionMailer adapters (e.g. 'postmark-rails')":wiki/Integration-with-postmark-rails-(-or-any-ActionMailer-adapter-)
+"Integration with ActionMailer adapters - e.g. 'postmark-rails'":wiki/Integration-with-postmark-rails-(-or-any-ActionMailer-adapter-)
