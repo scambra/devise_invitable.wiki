@@ -1,4 +1,5 @@
-When you use [postmark-rails](https://github.com/wildbit/postmark-rails) ( and propably any other adapter for ActionMailer ) you might run into a `NoMethodError` when you use a custom `ActionMailer` class.
+When you use [postmark-rails](https://github.com/wildbit/postmark-rails) ( and propably any other adapter for ActionMailer ),  
+you might run into a `NoMethodError` when you use a custom `ActionMailer` class.
 
 ```
 NoMethodError - undefined method `invitation_instructions' for MyCustomMailerKlass:Class:
