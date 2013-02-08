@@ -13,7 +13,7 @@ NoMethodError - undefined method `invitation_instructions' for MyCustomMailerKla
 To fix this, make sure you are including `DeviseInvitable::Mailer`.
 
 ```ruby
-class Ginmail < ActionMailer::Base
+class MyCustomMailerKlass < ActionMailer::Base
   
   include Devise::Mailers::Helpers
   # this is the important line for devise_invitable functionality
