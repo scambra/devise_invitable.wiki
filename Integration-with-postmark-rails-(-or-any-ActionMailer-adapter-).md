@@ -14,6 +14,7 @@ NoMethodError - undefined method `invitation_instructions' for MyCustomMailerKla
 To fix this, make sure you are including `DeviseInvitable::Mailer`.
 
 ```ruby
+# app/mailers/my_custom_mailer_klass.rb
 class MyCustomMailerKlass < ActionMailer::Base
   
   include Devise::Mailers::Helpers
@@ -25,4 +26,17 @@ class MyCustomMailerKlass < ActionMailer::Base
   end
 
 end
+```
+
+Don't forget to move the generated `devise_invitable` views  
+from `app/views/devise/` to `app/views/my_custom_mailer_klass/`.  
+To generate the `devise_invitable` views run `rails g devise_invitable:views`.
+The relevant views will appear in `app/views/devise/`.
+Your file structure should look like this:
+
+```
+app/views/my_custom_mailer_klass/
+app/views/my_custom_mailer_klass/invitation_instructions.html.erb
+app/views/my_custom_mailer_klass/invitations/edit.html.erb
+app/views/my_custom_mailer_klass/invitations/new.html.erb
 ```
