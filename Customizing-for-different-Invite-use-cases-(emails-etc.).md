@@ -31,12 +31,12 @@ The way to fix this is to create your own mailer class that inherits from Devise
 ```ruby
 class InviteMailer < Devise::Mailer
 
-  def guest_invitation_instructions(record)
-    devise_mail(record, :guest_invitation_instructions)
+  def guest_invitation_instructions(record, opts={})
+    devise_mail(record, :guest_invitation_instructions, opts)
   end
 
-  def friend_invitation_instructions(record)
-    devise_mail(record, :friend_invitation_instructions)
+  def friend_invitation_instructions(record, opts={})
+    devise_mail(record, :friend_invitation_instructions, opts)
   end
 
 end
