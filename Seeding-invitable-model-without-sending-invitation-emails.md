@@ -11,11 +11,12 @@ Here's how to prevent that:
       User.accept_invitation!(:invitation_token => @user.invitation_token, :password => password, :password_confirmation => password)
 
       puts "Created User #{email} with password #{password}"
+      @user
     end
 
-    adduser("user@example.com", "123456")
-    adduser("user2@example.com", "123456")
-    adduser("user3@example.com", "123456")
+    user1 = adduser("user@example.com", "123456")
+    user2 = adduser("user2@example.com", "123456")
+    user3 = adduser("user3@example.com", "123456")
 
     # hmmm... same passwords? Naughty seeds! ;)
 ```
