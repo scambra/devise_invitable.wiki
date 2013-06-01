@@ -14,3 +14,6 @@ Spanish (devise_invitable.es.yml)
 
 Russian (devise_invitable.ru.yml)
 "https://gist.github.com/4001382":https://gist.github.com/4001382 by "@NILID":https://github.com/NILID
+
+Norwegian (devise_invitable.no.yml)
+"https://gist.github.com/5689432":https://gist.github.com/5689432 by "@badeball":https://github.com/badeball
