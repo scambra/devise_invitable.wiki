@@ -1,0 +1,1 @@
+https://github.com/scambra/devise_invitable/issues/177
