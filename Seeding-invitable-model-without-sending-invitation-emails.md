@@ -1,5 +1,3 @@
-It doesn't work with devise >= 3.1
-
 Some might consider it useless noise to fire off invitation emails when seeding an invitable model.
 
 Here's how to prevent that:
@@ -10,7 +8,8 @@ Here's how to prevent that:
       @user = User.invite!(:email => email) do |u|
         u.skip_invitation = true
       end
-      User.accept_invitation!(:invitation_token => @user.invitation_token, :password => password, :password_confirmation => password)
+      token = Devise::VERSION >= "3.1.0" ? @user.instance_variable_get(:@raw_invitation_token) : @user.invitation_token
+      User.accept_invitation!(:invitation_token => token, :password => password, :password_confirmation => password)
 
       puts "Created User #{email} with password #{password}"
       @user
