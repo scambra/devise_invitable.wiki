@@ -1,3 +1,5 @@
+It doesn't work with devise >= 3.1
+
 Some might consider it useless noise to fire off invitation emails when seeding an invitable model.
 
 Here's how to prevent that:
