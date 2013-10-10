@@ -100,7 +100,7 @@ To accomplish this you can use your own mailer instead of having devise email th
     end
 
     class NotificationMailer < ActionMailer::Base
-      def invite_message(user, venue, from, subject, content)
+      def invite_message(user, from, subject, content)
         @user = user
         @token = user.raw_invitation_token
         invitation_link = accept_user_invitation_url(:invitation_token => @token)
