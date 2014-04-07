@@ -7,7 +7,7 @@ Dutch (devise_invitable.nl.yml)
 "https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
 
 French (devise_invitable.fr.yml)
-"https://gist.github.com/scambra/10015776":https://gist.github.com/scambra/10015776 by "cedricbousmanne":https://github.com/cedricbousmanne
+"https://gist.github.com/scambra/10015776":https://gist.github.com/scambra/10015776 by "@cedricbousmanne":https://github.com/cedricbousmanne
 
 German (devise_invitable.de.yml)
 "https://gist.github.com/1311857":https://gist.github.com/1311857 by "@preek":http://github.com/preek
