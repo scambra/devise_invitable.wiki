@@ -3,17 +3,20 @@ Translations for DeviseInvitable
 Danish (devise_invitable.da.yml)
 "https://gist.github.com/1065742":https://gist.github.com/1065742 by "@cabgfx":http://github.com/cabgfx
 
-German (devise_invitable.de.yml)
-"https://gist.github.com/1311857":https://gist.github.com/1311857 by "@preek":http://github.com/preek
-
 Dutch (devise_invitable.nl.yml)
 "https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
 
-Spanish (devise_invitable.es.yml)
-"https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
+French (devise_invitable.fr.yml)
+https://gist.github.com/scambra/10015776:"https://gist.github.com/scambra/10015776" by "cedricbousmanne":https://github.com/cedricbousmanne
+
+German (devise_invitable.de.yml)
+"https://gist.github.com/1311857":https://gist.github.com/1311857 by "@preek":http://github.com/preek
+
+Norwegian (devise_invitable.no.yml)
+"https://gist.github.com/5689432":https://gist.github.com/5689432 by "@badeball":https://github.com/badeball
 
 Russian (devise_invitable.ru.yml)
 "https://gist.github.com/4001382":https://gist.github.com/4001382 by "@NILID":https://github.com/NILID
 
-Norwegian (devise_invitable.no.yml)
-"https://gist.github.com/5689432":https://gist.github.com/5689432 by "@badeball":https://github.com/badeball
+Spanish (devise_invitable.es.yml)
+"https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
