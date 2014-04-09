@@ -1,5 +1,8 @@
 Translations for DeviseInvitable
 
+Portuguese (devise_invitable.pt.yml, devise_invitable.pt-BR.yml)
+"https://gist.github.com/bastosmichael/10282970":https://gist.github.com/bastosmichael/10282970 by "@bastosmichael":http://github.com/bastosmichael
+
 Danish (devise_invitable.da.yml)
 "https://gist.github.com/1065742":https://gist.github.com/1065742 by "@cabgfx":http://github.com/cabgfx
 
