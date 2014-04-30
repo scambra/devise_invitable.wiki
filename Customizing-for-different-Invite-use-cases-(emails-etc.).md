@@ -96,6 +96,13 @@ To accomplish this you can use your own mailer instead of having devise email th
 
         @user.deliver_invitation
         email = NotificationMailer.invite_message(@user, @from, @subject, @content)
+
+        if @user.errors.empty?
+          flash[:notice] = "successfully sent invite to #{@user.email}"
+          respond_with @user, :location => root_path
+        else
+          render :new
+        end
       end
     end
 
