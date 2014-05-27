@@ -95,7 +95,7 @@ To accomplish this you can use your own mailer instead of having devise email th
         end
 
         @user.deliver_invitation
-        email = NotificationMailer.invite_message(@user, @from, @subject, @content)
+        NotificationMailer.invite_message(@user, @from, @subject, @content).deliver
 
         if @user.errors.empty?
           flash[:notice] = "successfully sent invite to #{@user.email}"
