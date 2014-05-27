@@ -94,8 +94,8 @@ To accomplish this you can use your own mailer instead of having devise email th
           u.skip_invitation = true
         end
 
-        @user.deliver_invitation
         NotificationMailer.invite_message(@user, @from, @subject, @content).deliver
+        @user.deliver_invitation # mark invitation as delivered
 
         if @user.errors.empty?
           flash[:notice] = "successfully sent invite to #{@user.email}"
