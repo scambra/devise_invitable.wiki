@@ -19,7 +19,7 @@ Norwegian (devise_invitable.no.yml)
 "https://gist.github.com/5689432":https://gist.github.com/5689432 by "@badeball":https://github.com/badeball
 
 Russian (devise_invitable.ru.yml)
-"https://gist.github.com/4001382":https://gist.github.com/4001382 by "@NILID":https://github.com/NILID
+"https://gist.github.com/volonterx/bb276c2d9d157571e69d":https://gist.github.com/volonterx/bb276c2d9d157571e69d by "@volonterx":https://github.com/volonterx
 
 Spanish (devise_invitable.es.yml)
 "https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
