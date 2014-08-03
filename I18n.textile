@@ -23,3 +23,6 @@ Russian (devise_invitable.ru.yml)
 
 Spanish (devise_invitable.es.yml)
 "https://gist.github.com/3918057":https://gist.github.com/3918057 by "@igmaring":https://github.com/igmarin
+
+Ukrainian (devise_invitable.ua.yml)
+"https://gist.github.com/lunich/09fba98d33a39a3aa6ae":https://gist.github.com/lunich/09fba98d33a39a3aa6ae
