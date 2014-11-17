@@ -5,7 +5,7 @@ in your devise model, put
 attr_writer :invitation_instructions
 
 def deliver_invitation
- if @invitation_instructions
+ if @invitation_instructions.present?
    ::Devise.mailer.send(@invitation_instructions, self).deliver
  else
    super
