@@ -26,3 +26,6 @@ Spanish (devise_invitable.es.yml)
 
 Ukrainian (devise_invitable.ua.yml)
 "https://gist.github.com/lunich/09fba98d33a39a3aa6ae":https://gist.github.com/lunich/09fba98d33a39a3aa6ae
+
+Estonian (devise_invitable.et.yml)
+"https://github.com/atjackiejohns/devise_invitable.et.yml":https://github.com/atjackiejohns/devise_invitable.et.yml
