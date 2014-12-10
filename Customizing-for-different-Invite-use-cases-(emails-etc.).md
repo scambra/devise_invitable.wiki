@@ -127,6 +127,8 @@ To accomplish this you can use your own mailer instead of having devise email th
 
 The `raw_invitation_token` only exists in newer versions of devise_invitable (compatible with devise >= 3.1).
 
+Note that you must send the email with the user object instance that generated the token, as `user.raw_invitation_token` is available only to the instance and is not persisted in the database.
+
 We are essentially skipping the devise invitation email process all together and using our own mailer. We take the content as a parameter and send it as the body of the email. We even substitute placeholders with their actual values.
 
 This solution will give you a lot of flexibility to do whatever you want with emails. You can even add a tracking pixel to it if you would like.
