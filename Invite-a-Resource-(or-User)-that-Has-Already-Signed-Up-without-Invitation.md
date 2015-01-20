@@ -1,8 +1,12 @@
 DeviseInvitable provides a mechanism for re-sending invitations to users who have already been invited.
 
-If you'd like to send an invitation to a user that has already signed up, but has not been invited (in other words, they signed up on their own), then you'll want to add that logic to either your `InvitationsController`'s `#create` action or to the protected method, `invite_resource`, by overriding one of the methods (as recommended in the [README section on Configuring Controllers](https://github.com/scambra/devise_invitable#configuring-controllers)).
+In my case, I wanted to invite an existing `User` because the invitation associates a generic user with an "admin" user, who controls the "team" and manages payment info for all invited users. 
 
-Below is an example implementation of sending an invitation to a user that has already signed up, but has not been invited. I've decided to add the new logic in the `invite_resource` method instead of the `#create` action.
+If you'd like to send an invitation to a user that has already signed up, but has not been invited (in other words, they signed up on their own), then you'll need to customize DeviseInvitable's behavior.
+
+You'll want to add that new logic to either your `InvitationsController`'s `#create` action or to the protected method, `invite_resource`, by overriding one of the methods (as recommended in the [README section on Configuring Controllers](https://github.com/scambra/devise_invitable#configuring-controllers)).
+
+Below is an example implementation. I've decided to add the new logic in the `invite_resource` method instead of the `#create` action.
 
 The new logic checks if a user already exists with the submitted email address (`invite_params[:email]`).  It also prevents a user from sending an invitation to their own email address.
 
