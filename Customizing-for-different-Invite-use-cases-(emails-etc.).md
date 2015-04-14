@@ -62,7 +62,7 @@ Sometimes you might want to add a dynamic email header instead of pulling someth
 class User < ActiveRecord::Base
   #... regular implementation ...
   
-  # This method is called interally during the Devise invitation process. We are
+  # This method is called internally during the Devise invitation process. We are
   # using it to allow for a custom email subject. These options get merged into the
   # internal devise_invitable options. Tread Carefully.
   #
@@ -94,7 +94,7 @@ To accomplish this you can use your own mailer instead of having devise email th
           u.skip_invitation = true
         end
 
-        NotificationMailer.invite_message(@user, @from, @subject, @content).deliver
+        NotificationMailer.invite_message(@user, @from, @subject, @content).deliver if @user.errors.empty?
         @user.invitation_sent_at = Time.now.utc # mark invitation as delivered
 
         if @user.errors.empty?
