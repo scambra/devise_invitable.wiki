@@ -33,3 +33,6 @@ Ukrainian (devise_invitable.ua.yml)
 
 Estonian (devise_invitable.et.yml)
 "https://github.com/atjackiejohns/devise_invitable.et.yml":https://github.com/atjackiejohns/devise_invitable.et.yml
+
+Turkish (devise_invitable.tr.yml)
+"https://gist.github.com/alioktay/d021d71ad64aa8889518":https://gist.github.com/alioktay/d021d71ad64aa8889518
