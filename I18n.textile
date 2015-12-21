@@ -39,3 +39,6 @@ Turkish (devise_invitable.tr.yml)
 
 Korean (devise_invitable.ko.yml)
 "https://gist.github.com/luciuschoi/519a661f49f6ae59337b":https://gist.github.com/luciuschoi/519a661f49f6ae59337b
+
+Vietnamese (devise_invitable.vi.yml)
+"https://gist.github.com/chungphuoc/82fcea7bb4a6d526cc34" :https://gist.github.com/chungphuoc/82fcea7bb4a6d526cc34
