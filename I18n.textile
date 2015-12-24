@@ -42,3 +42,6 @@ Korean (devise_invitable.ko.yml)
 
 Vietnamese (devise_invitable.vi.yml)
 "https://gist.github.com/chungphuoc/82fcea7bb4a6d526cc34":https://gist.github.com/chungphuoc/82fcea7bb4a6d526cc34 by "chungphuoc":https://github.com/chungphuoc
+
+Japanese (devise_invitable.ja.yml)
+"https://gist.github.com/ihara2525/cd6b009c242d10bff7b2":https://gist.github.com/ihara2525/cd6b009c242d10bff7b2 by "@ihara2525":https://github.com/ihara2525
