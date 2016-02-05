@@ -45,3 +45,6 @@ Vietnamese (devise_invitable.vi.yml)
 
 Japanese (devise_invitable.ja.yml)
 "https://gist.github.com/ihara2525/cd6b009c242d10bff7b2":https://gist.github.com/ihara2525/cd6b009c242d10bff7b2 by "@ihara2525":https://github.com/ihara2525
+
+Polish (devise_invitable.pl.yml)
+"https://gist.github.com/kulisz/25dfbb1eb3676caf8fac":https://gist.github.com/kulisz/25dfbb1eb3676caf8fac by "@kulisz":https://gist.github.com/kulisz
