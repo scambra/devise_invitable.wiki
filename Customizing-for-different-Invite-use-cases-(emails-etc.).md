@@ -1,16 +1,8 @@
 Sometimes you want to be able to send different invites for a variety of different reasons. Eg. Inviting a VIP user vs Inviting a regular user. Here is an example of doing it for a "friend" and for a "guest"
 
-in your devise model, put 
+In your devise model, put:
 ```ruby
-attr_writer :invitation_instructions
-
-def deliver_invitation
- if @invitation_instructions.present?
-   ::Devise.mailer.send(@invitation_instructions, self).deliver
- else
-   super
- end
-end
+attr_accessor :invitation_instructions
 
 def self.invite_guest!(attributes={}, invited_by=nil)
  self.invite!(attributes, invited_by) do |invitable|
@@ -24,33 +16,27 @@ def self.invite_friend!(attributes={}, invited_by=nil)
  end
 end
 ```
-From here if you run ```User.invite_guest!(:email => 'email@domain.com')``` you should get an error that says that Devise::Mailer has no method such as guest_invitation_instructions. 
+From here if you run ```User.invite_guest!(:email => 'email@domain.com')``` you will get the exact same email. 
 
-The way to fix this is to create your own mailer class that inherits from Devise::Mailer, and create those methods yourself. EG.
+The way to fix this is to create your own mailer class that inherits from Devise::Mailer, and modify `invitation_instructions` method yourself. EG.
 
 ```ruby
 class InviteMailer < Devise::Mailer
 
-  def guest_invitation_instructions(record, opts={})
-    devise_mail(record, :guest_invitation_instructions, opts)
-  end
-
-  def friend_invitation_instructions(record, opts={})
-    devise_mail(record, :friend_invitation_instructions, opts)
+  def invitation_instructions(record, token, opts={})
+    @token = token
+    devise_mail(record, record.invitation_instructions || :invitation_instructions, opts)
   end
 
 end
 ```
 
-in your devise.rb add the line 
-
+To make `InviteMailer` your default class to send emails (wont override your other emails, which will still be sent by devise mailer) add this line to `config/initializers/devise.rb`:
 ```ruby
 config.mailer = "InviteMailer"
 ```
 
-to make invite mailer your default class to send emails (wont override your other emails, which will still be sent by devise mailer)
-
-Lastly, create your views in views/invite_mailer/guest_invitation_instructions and you should be all set!
+Lastly, create your views in `views/invite_mailer/guest_invitation_instructions` and you should be all set!
 
 **NOTE:** When you create custom mailer (for example "InviteMailer") old devise mailer views should be moved to new mailer directory (just copy files from /app/views/devise/mailer/ to /app/views/invite_mailer/).
 
