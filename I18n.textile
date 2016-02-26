@@ -19,6 +19,9 @@ French (devise_invitable.fr.yml)
 German (devise_invitable.de.yml)
 "https://gist.github.com/1311857":https://gist.github.com/1311857 by "@preek":http://github.com/preek
 
+Italian (devise_invitable.it.yml)
+"https://gist.github.com/iwan/9aa26c05072b3f82b24b":https://gist.github.com/iwan/9aa26c05072b3f82b24b by "@iwan":http://github.com/iwan
+
 Norwegian (devise_invitable.no.yml)
 "https://gist.github.com/5689432":https://gist.github.com/5689432 by "@badeball":https://github.com/badeball
 
