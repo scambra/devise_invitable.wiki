@@ -3,6 +3,8 @@ Translations for DeviseInvitable
 Arabic (devise_invitable.ar.yml)
 "https://gist.github.com/7970492e66e5dfc7b9db":https://gist.github.com/7970492e66e5dfc7b9db by "@zakwanhaj":http://github.com/zakwanhaj
 
+Persian (devise_invitable.fa.yml)
+"https://gist.github.com/hadifarnoud/ae0de1834a03158c9579f84d3b0296ed":https://gist.github.com/hadifarnoud/ae0de1834a03158c9579f84d3b0296ed by "@hadifarnoud":http://github.com/hadifarnoud
 
 Portuguese (devise_invitable.pt.yml, devise_invitable.pt-BR.yml)
 "https://gist.github.com/thiagogsr/bdc941ffcd79ef191af4":https://gist.github.com/thiagogsr/bdc941ffcd79ef191af4 by "@thiagogsr":http://github.com/thiagogsr
