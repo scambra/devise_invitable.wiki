@@ -14,6 +14,7 @@ Danish (devise_invitable.da.yml)
 
 Dutch (devise_invitable.nl.yml)
 "https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
+"https://gist.github.com/basplas/556296d20446109998a1877c7231f2bd":https://gist.github.com/basplas/556296d20446109998a1877c7231f2bd by "@basplas":https://gist.github.com/basplas
 
 French (devise_invitable.fr.yml)
 "https://gist.github.com/scambra/10015776":https://gist.github.com/scambra/10015776 by "@cedricbousmanne":https://github.com/cedricbousmanne
