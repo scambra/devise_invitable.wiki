@@ -35,9 +35,7 @@ class InvitationsController < Devise::InvitationsController
   protected
 
   def update_sanitized_params
-    devise_parameter_sanitizer.for(:accept_invitation) do |u|
-      u.permit(:name, :password, :password_confirmation, :invitation_token, :avatar, :avatar_cache)
-    end
+    devise_parameter_sanitizer.permit(:accept_invitation, keys: [:name, :password, :password_confirmation, :invitation_token, :avatar, :avatar_cache])
   end
 end
 ```
