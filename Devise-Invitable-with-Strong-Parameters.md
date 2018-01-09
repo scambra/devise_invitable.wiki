@@ -3,7 +3,7 @@ Invitable gem uses 'resource_params' method in the controller methods to parse t
 ```
 class Users::InvitationsController < Devise::InvitationsController
    private
-   def resource_params
+   def update_resource_params
      params.require(:user).permit(:name, :email,:invitation_token, :your_params_here)
    end
 end
