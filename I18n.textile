@@ -11,6 +11,7 @@ Portuguese (devise_invitable.pt.yml, devise_invitable.pt-BR.yml)
 
 Danish (devise_invitable.da.yml)
 "https://gist.github.com/1065742":https://gist.github.com/1065742 by "@cabgfx":http://github.com/cabgfx
+https://gist.github.com/grantzau/f970187dd0df3a97bdee068ce4ea69e9 for version 1.7.3
 
 Dutch (devise_invitable.nl.yml)
 "https://gist.github.com/1311861":https://gist.github.com/1311861 by "@berkes":http://github.com/berkes
