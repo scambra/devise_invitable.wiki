@@ -14,7 +14,7 @@ Create controller with the following code. Set the parameters you want to update
 ```ruby
 class InvitationsController < Devise::InvitationsController
 
-  before_filter :update_sanitized_params, only: :update
+  before_action :update_sanitized_params, only: :update
 
   # PUT /resource/invitation
   def update
