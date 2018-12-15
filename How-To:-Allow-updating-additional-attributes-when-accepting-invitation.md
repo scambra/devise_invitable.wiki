@@ -1,4 +1,4 @@
-Sometimes you want to update other resource attributes in addition to `password` and `password confirmation` during invitation acceptance process. For instance, you would like to allow user to upload avatar or set his name. So, here is how to do it:
+Sometimes you want to update other resource attributes in addition to `password` and `password confirmation` during invitation acceptance process. For instance, you would like to allow the user to upload avatar or set their name. Here is how to do it:
 
 Override default controller in your routes:
 
