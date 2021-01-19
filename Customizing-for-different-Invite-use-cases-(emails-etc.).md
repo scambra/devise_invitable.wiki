@@ -42,7 +42,9 @@ Lastly, create your views in `views/invite_mailer/guest_invitation_instructions`
 
 ## Customizing email headers
 
-Sometimes you might want to add a dynamic email header instead of pulling something statically from `config/locals`. For example, a personalized custom subject header. Here's an easy way to achieve this in devise older than 2.2.0, for >= 2.2.0 you must overwrite mailer and customize it:
+Sometimes you might want to add a dynamic email header instead of pulling something statically from `config/locals`. For example, a personalized custom subject header. Here's an easy way to achieve this in devise versions below 2.2.0. 
+
+⚠️ for Devise >= 2.2.0 this will not work, you will have to override the mailer class and customize it.
 
 ```ruby
 class User < ActiveRecord::Base
