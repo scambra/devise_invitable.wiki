@@ -28,6 +28,10 @@ German informal (devise_invitable.de.yml)
 
 Hong Kong (devise_invitable.zh-HK.yml)
 "https://gist.github.com/timshingyu/23259ea2a8063f0e3886bdd5f9309a42":https://gist.github.com/timshingyu/23259ea2a8063f0e3886bdd5f9309a42 by "@timshingyu":http://github.com/timshingyu
+"https://gist.github.com/tom-spalding/0cb8f86c45d7907cadbc8dfe96ed9789":https://gist.github.com/tom-spalding/0cb8f86c45d7907cadbc8dfe96ed9789 by "@tom-spalding":http://github.com/tom-spalding
+
+Thai (devise_invitable.th.yml)
+"https://gist.github.com/tom-spalding/0cb8f86c45d7907cadbc8dfe96ed9789":https://gist.github.com/tom-spalding/0cb8f86c45d7907cadbc8dfe96ed9789 by "@tom-spalding":http://github.com/tom-spalding
 
 Italian (devise_invitable.it.yml)
 "https://gist.github.com/iwan/9aa26c05072b3f82b24b":https://gist.github.com/iwan/9aa26c05072b3f82b24b by "@iwan":http://github.com/iwan
